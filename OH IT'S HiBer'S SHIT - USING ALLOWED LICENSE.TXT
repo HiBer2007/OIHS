@@ -1,0 +1,119 @@
+OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE (OIHS-UAL)
+Version 1.0 — 16 December 2026
+Template under OIHS Version 1.0
+
+THIS IS A TEMPLATE. IT IS NOT A VALID UAL UNTIL COMPLETED AND SIGNED BY THE
+OWNER.
+
+This UAL is issued by the Owner to the Licensee under the OH IT'S HiBer'S SHIT
+Private License (OIHS) Version 1.0. OIHS is a private license. No use of the
+Work is permitted except as expressly stated in this UAL. Capitalized terms have
+the meanings given in OIHS.
+
+1. PARTIES
+
+Owner: HiBer2007
+Licensee: [legal name]
+Effective date: [date]
+Term: [date / until revoked]
+Territory: [worldwide / specify]
+
+2. LICENSED WORK
+
+Identify the Work and portions covered by this UAL.
+
+[ ] Code: [repository, commit or version, file paths]
+[ ] Documentation: [repository, version, paths]
+[ ] Data: [repository, version, paths]
+[ ] Binary Distribution Files: [product, version, download location]
+[ ] Other: [describe]
+
+3. PERMITTED USES
+
+Only the uses expressly checked or written below are permitted.
+
+[ ] Internal non-commercial use
+[ ] Commercial Use: [describe the permitted commercial use, products, or services]
+[ ] Modification: [describe permitted modifications]
+[ ] Contribution: [describe permitted contributions]
+[ ] Distribution: [describe permitted distribution, recipients, and channels]
+[ ] Other: [describe]
+
+No other use is permitted. Any use not expressly granted is reserved by the
+Owner.
+
+4. DERIVATIVE PROTOCOLS
+
+The following Derivative Protocols apply to the licensed Code and other Work.
+The Licensee may use the licensed material only under the protocols expressly
+checked below and only within the scope stated.
+
+| Derivative Protocol | Applies to | Permitted? | Scope and conditions |
+| --- | --- | --- | --- |
+| OIHS Version 1.0 | [Code / Documentation / Data] | [Yes / No] | [scope] |
+| OIHS-DUMFC Version 1.0 | [Code] | [Yes / No] | [scope] |
+| [Other protocol] | [specify] | [Yes / No] | [scope] |
+
+[ ] No Derivative Protocol is permitted. In that case, the Licensee may not use
+the licensed Code, and may only use the Documentation or Data as expressly
+permitted in Section 3.
+
+5. PRODUCTION OF DERIVATIVE LICENSES
+
+Select one option:
+
+[ ] The Licensee is NOT permitted to produce any Derivative License.
+
+[ ] The Licensee IS permitted to produce Derivative Licenses, subject to the
+following conditions: [describe conditions, including permitted derivations,
+approval requirements, and reporting].
+
+If production is permitted, every Derivative License must:
+(a) be in writing;
+(b) identify OIHS and this UAL;
+(c) grant no rights broader than those granted by this UAL;
+(d) include the OIHS terms that apply to the licensed material;
+(e) specify the Derivative Protocol used for each portion of the Work; and
+(f) be delivered to the Owner within [number] days after it is issued.
+
+A Derivative License that does not comply with this Section is void.
+
+6. ATTRIBUTION AND NOTICES
+
+The Licensee must preserve the Attribution Notice and all copyright, license,
+and attribution notices in the Work. The Licensee must identify the Owner as
+"HiBer2007" and identify OIHS and its version in any permitted use. Additional
+attribution requirements: [specify].
+
+7. FEES AND ROYALTIES
+
+[None / specify amount, payment schedule, and conditions].
+
+8. TERMINATION
+
+This UAL terminates on [date / event] or earlier upon breach of this UAL or
+OIHS. On termination, the Licensee must stop using the Work and destroy all
+copies in its possession or control, except as required by applicable law.
+Sections that by their nature should survive, including ownership, attribution,
+disclaimers, and limitations of liability, survive termination.
+
+9. MISCELLANEOUS
+
+This UAL is subject to OIHS. In the event of a conflict, this UAL controls only
+as to the rights expressly granted by this UAL, and all other terms of OIHS
+remain in effect. No term of this UAL may be waived or modified except in a
+written instrument signed by the Owner. This UAL is executed in English and
+Chinese; the English version is the official text and prevails over the Chinese
+translation in case of conflict. No other terms apply unless agreed in writing
+by the Owner.
+
+10. SIGNATURES
+
+Owner: ______________________________  Date: __________________
+
+Licensee: ___________________________  Date: __________________
+
+By signing, the Licensee confirms that it has read, understood, and accepted
+OIHS and this UAL.
+
+END OF UAL
