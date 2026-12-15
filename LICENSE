@@ -1,15 +1,24 @@
 ALL RIGHTS RESERVED
 
-Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>. All rights reserved.
+Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>. All rights
+reserved.
 
 No part of this repository may be used, copied, modified, distributed, or
 otherwise exploited without the prior written permission of the copyright
-owner, except as expressly provided in the OIHS license documents listed below.
+owner, except as expressly provided in the OIHS license documents listed
+below.
 
-OIHS is a private license. Public use is prohibited. Except as expressly
-provided in the OIHS documents listed below (including the binary-use exception
-in OIHS-DUMFC), any use requires a separate written OIHS Using Allowed License
-(OIHS-UAL).
+OIHS is a private license. The Work is not licensed to the public. Except
+as expressly provided in the OIHS documents listed below — including the
+review-only access to Code governed by OIHS-DUMFC and the unrestricted use
+of officially distributed Binary Distribution Files that OIHS-DUMFC permits
+— any use of the Work requires a separate written OIHS Using Allowed
+License (OIHS-UAL) issued by the Owner.
+
+Order of precedence: (1) a signed OIHS-UAL, but only as to the rights it
+expressly grants; (2) each applicable Derivative Protocol, but only for the
+material it covers; (3) OIHS; (4) this notice. In every case, the English
+texts prevail over the Chinese translations.
 
 License documents:
 
@@ -26,7 +35,8 @@ License documents:
 - OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.CN.TXT
   OIHS-UAL Version 1.0 — Chinese translation
 
-In case of conflict between an English text and a Chinese translation, the
-English text prevails.
+Capitalized terms used in this notice have the meanings given in OIHS.
+Nothing in this repository constitutes legal advice, and nothing here grants
+rights under the GNU LGPL version 3 or any Creative Commons license.
 
 END OF LICENSE
