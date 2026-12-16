@@ -2,8 +2,11 @@
 
 > **English abstract** — OIHS 1.1 is a private, source-available licensing
 > framework by HiBer2007 — **not** an open-source license, not offered to
-> the public. Defaults: (1) **all rights reserved**; (2) viewing does
-> **not** constitute acceptance — actual use does; (3) viewing, review,
+> the public. Defaults: (1) the eight OIHS license documents themselves are
+> all rights reserved — a project that applies OIHS is licensed under the OIHS
+> text in its own `LICENSE` / `LICENSE.CN` files, not under this repository's
+> notice; (2) viewing does **not** constitute acceptance — actual use does;
+> (3) viewing, review,
 > and platform forks are allowed, other use is not; (4) officially
 > distributed **binaries** may be used without a UAL for **non-commercial
 > purposes only** — commercial use always requires a written **OIHS-UAL**;
@@ -18,7 +21,9 @@
 OIHS（OH IT'S HiBer'S SHIT）是一套**私有许可协议框架**，由 HiBer2007 制定，
 用于其名下仓库中的代码、文档与数据。它具有以下性质：
 
-- **私有许可**：不向公众授予使用许可；默认状态为 ALL RIGHTS RESERVED。
+- **私有许可**：不向公众授予使用许可；本仓库中的 8 个协议文件本身保留所有权利
+  （ALL RIGHTS RESERVED）。应用 OIHS 的项目，其 `LICENSE` / `LICENSE.CN`
+  写入 OIHS 正文，而不是这份保留权利声明。
 - **源码可见，但默认不可用**：任何人都可以查看、审阅代码以理解它，但这
   不是使用许可；实际使用需要单独的书面授权（OIHS-UAL），或协议明确允许
   的例外（见下）。
@@ -33,7 +38,7 @@ OIHS（OH IT'S HiBer'S SHIT）是一套**私有许可协议框架**，由 HiBer2
 
 | 文件 | 角色 | 语言/效力 |
 | --- | --- | --- |
-| [`LICENSE`](LICENSE) | 总声明：ALL RIGHTS RESERVED、效力层级 | 英文 |
+| [`LICENSE`](LICENSE) | 总声明：适用于 8 个协议文件的 ALL RIGHTS RESERVED、效力层级 | 英文 |
 | [`OH IT'S HiBer'S SHIT.TXT`](<OH IT'S HiBer'S SHIT.TXT>) | **OIHS 1.1 主协议** | 英文·正式 |
 | [`OH IT'S HiBer'S SHIT.CN.TXT`](<OH IT'S HiBer'S SHIT.CN.TXT>) | OIHS 1.1 主协议 | 中文·参考 |
 | [`OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.TXT`](<OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.TXT>) | **OIHS-DUMFC 1.1 衍生协议** | 英文·正式 |
