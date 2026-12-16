@@ -1,6 +1,6 @@
 OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT (OIHS-CLA)
-Version 1.1 — 16 December 2026
-Issued under OIHS Version 1.1
+Version 1.2 — 16 December 2026
+Issued under OIHS Version 1.2
 
 Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>
 All rights reserved.
@@ -90,11 +90,10 @@ maintenance, or update obligation; see OIHS Section 6.11.
 
 This agreement and any dispute arising out of it are governed by OIHS
 Section 6.12 (governing law and dispute resolution). This agreement is
-executed in English and Chinese; the English text (OH IT'S HiBer'S SHIT -
-CONTRIBUTOR LICENSE AGREEMENT.TXT) is the official text and prevails over
-the Chinese translation (OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE
-AGREEMENT.CN.TXT) in the event of any conflict or inconsistency. This
-agreement may be amended only in a written instrument signed by the Owner.
+executed in English and Chinese; the English text of this agreement is the
+official text and prevails over the Chinese translation in the event of any
+conflict or inconsistency. This agreement may be amended only in a written
+instrument signed by the Owner.
 
 10. SIGNATURES (OPTIONAL CONFIRMATION)
 

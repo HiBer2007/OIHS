@@ -1,6 +1,6 @@
 # OH IT'S HiBer'S SHIT (OIHS)
 
-> **English abstract** — OIHS 1.1 is a private, source-available licensing
+> **English abstract** — OIHS 1.2 is a private, source-available licensing
 > framework by HiBer2007 — **not** an open-source license, not offered to
 > the public. Defaults: (1) the eight OIHS license documents themselves are
 > all rights reserved — a project that applies OIHS is licensed under the OIHS
@@ -13,8 +13,9 @@
 > (5) Code expressly designated under **OIHS-DUMFC** is review-only — no
 > citation, copying, modification, or source use, except through the DUMFC
 > contribution exception; (6) Contributions are governed by the standalone
-> **OIHS-CLA**. English texts are official and prevail over the Chinese
-> translations.
+> **OIHS-CLA**; (7) every protocol text is self-contained — it references no
+> other file or path — and may be distributed verbatim on its own. English
+> texts are official and prevail over the Chinese translations.
 
 ## 这是什么
 
@@ -39,14 +40,14 @@ OIHS（OH IT'S HiBer'S SHIT）是一套**私有许可协议框架**，由 HiBer2
 | 文件 | 角色 | 语言/效力 |
 | --- | --- | --- |
 | [`LICENSE`](LICENSE) | 总声明：适用于 8 个协议文件的 ALL RIGHTS RESERVED、效力层级 | 英文 |
-| [`OH IT'S HiBer'S SHIT.TXT`](<OH IT'S HiBer'S SHIT.TXT>) | **OIHS 1.1 主协议** | 英文·正式 |
-| [`OH IT'S HiBer'S SHIT.CN.TXT`](<OH IT'S HiBer'S SHIT.CN.TXT>) | OIHS 1.1 主协议 | 中文·参考 |
-| [`OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.TXT`](<OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.TXT>) | **OIHS-DUMFC 1.1 衍生协议** | 英文·正式 |
-| [`OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.CN.TXT`](<OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.CN.TXT>) | OIHS-DUMFC 1.1 衍生协议 | 中文·参考 |
-| [`OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.TXT`](<OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.TXT>) | **OIHS-UAL 1.1 授权模板** | 英文·模板 |
-| [`OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.CN.TXT`](<OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.CN.TXT>) | OIHS-UAL 1.1 授权模板 | 中文·模板 |
-| [`OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.TXT`](<OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.TXT>) | **OIHS-CLA 1.1 贡献者协议** | 英文·正式 |
-| [`OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.CN.TXT`](<OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.CN.TXT>) | OIHS-CLA 1.1 贡献者协议 | 中文·参考 |
+| [`OH IT'S HiBer'S SHIT.TXT`](<OH IT'S HiBer'S SHIT.TXT>) | **OIHS 1.2 主协议** | 英文·正式 |
+| [`OH IT'S HiBer'S SHIT.CN.TXT`](<OH IT'S HiBer'S SHIT.CN.TXT>) | OIHS 1.2 主协议 | 中文·参考 |
+| [`OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.TXT`](<OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.TXT>) | **OIHS-DUMFC 1.2 衍生协议** | 英文·正式 |
+| [`OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.CN.TXT`](<OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.CN.TXT>) | OIHS-DUMFC 1.2 衍生协议 | 中文·参考 |
+| [`OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.TXT`](<OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.TXT>) | **OIHS-UAL 1.2 授权模板** | 英文·模板 |
+| [`OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.CN.TXT`](<OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.CN.TXT>) | OIHS-UAL 1.2 授权模板 | 中文·模板 |
+| [`OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.TXT`](<OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.TXT>) | **OIHS-CLA 1.2 贡献者协议** | 英文·正式 |
+| [`OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.CN.TXT`](<OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.CN.TXT>) | OIHS-CLA 1.2 贡献者协议 | 中文·参考 |
 
 ## 效力层级
 
@@ -55,13 +56,15 @@ OIHS（OH IT'S HiBer'S SHIT）是一套**私有许可协议框架**，由 HiBer2
 1. 已签署的 **OIHS-UAL**（仅在其明确授予的权利范围内优先）；
 2. 适用的**衍生协议**（仅在其管辖的材料范围内优先）；
 3. **OIHS** 主协议；
-4. `LICENSE` 总声明。
+
+本仓库根目录的 `LICENSE` 只是针对本仓库 8 个协议文件的总声明，不参与
+应用 OIHS 的项目的效力层级。
 
 **贡献**一律由 **OIHS-CLA** 单独管辖。任何情形下，英文文本优先于中文译本。
 协议受中华人民共和国法律管辖，争议提交所有者住所地有管辖权的人民法院
 （OIHS 6.12）。
 
-## OIHS 核心规则（1.1）
+## OIHS 核心规则（1.2）
 
 1. **禁止公众使用**：不向公众授予任何许可；除明确例外（审阅访问、Fork、
    二进制非商业使用、衍生协议允许项、UAL）外，使用须取得书面 OIHS-UAL
@@ -153,8 +156,8 @@ OIHS-DUMFC **仅适用于所有者明确指定**的代码（文件头声明、�
 OIHS 与 OIHS-DUMFC 均非 SPDX 标准许可证，建议在源文件中使用自定义标识：
 
 ```text
-SPDX-License-Identifier: LicenseRef-OIHS-1.1
-SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.1
+SPDX-License-Identifier: LicenseRef-OIHS-1.2
+SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.2
 ```
 
 GitHub 会将自定义许可证识别为 "Other"。请在所有文件头、范围清单与发布包
@@ -170,6 +173,15 @@ OIHS 是**独立协议**，不是上述任何许可证的修改版本：
 - 本仓库不授予、也不声称授予上述任何许可证项下的权利；
 - 仓库中的第三方组件仍适用其各自许可证，OIHS 不对其作任何变更；可通过
   THIRD-PARTY-NOTICES 或范围清单标明不适用 OIHS 的文件（OIHS 6.1）。
+
+## 版本历史
+
+- **1.2（2026-12-16）**：协议正文不再包含对任何文件名或路径的引用，
+  OIHS 与 OIHS-DUMFC 文本均可独立发行（OIHS 第 7 条“独立发行”、
+  DUMFC 第 3.6 条）；效力层级移除 LICENSE 总声明层级；应用方式改为将
+  OIHS 原文直接复制到项目的 `LICENSE` / `LICENSE.CN`。
+- **1.1（2026-12-16）**：非商业二进制免 UAL、贡献豁免、CLA 拆分、
+  实际使用即接受；语言润色。
 
 ## 重要法律提示
 

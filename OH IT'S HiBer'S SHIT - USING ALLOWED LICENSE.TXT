@@ -1,12 +1,12 @@
 OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE (OIHS-UAL)
-Version 1.1 — 16 December 2026
-Template under OIHS Version 1.1
+Version 1.2 — 16 December 2026
+Template under OIHS Version 1.2
 
 THIS DOCUMENT IS A TEMPLATE ONLY. IT IS NOT A VALID UAL UNTIL THE OWNER HAS
 COMPLETED IT AND SIGNED IT.
 
 This UAL is issued by the Owner to the Licensee under the OH IT'S HiBer'S
-SHIT Private License (OIHS) Version 1.1. OIHS is a private license. No use
+SHIT Private License (OIHS) Version 1.2. OIHS is a private license. No use
 of the Work is permitted except as expressly stated in this UAL or as
 permitted by OIHS itself. Capitalized terms have the meanings given in OIHS.
 
@@ -71,8 +71,8 @@ clauses (e) and (f) of OIHS Section 2.5.
 
 | Protocol | Applies to | Permitted? | Scope and conditions |
 | --- | --- | --- | --- |
-| OIHS Version 1.1 | [Code / Documentation / Data] | [Yes / No] | [scope] |
-| OIHS-DUMFC Version 1.1 | [Code] | [Yes / No] | [scope] |
+| OIHS Version 1.2 | [Code / Documentation / Data] | [Yes / No] | [scope] |
+| OIHS-DUMFC Version 1.2 | [Code] | [Yes / No] | [scope] |
 | [Other Derivative Protocol] | [specify] | [Yes / No] | [scope] |
 
 [ ] No Derivative Protocol is permitted. In that case, the Licensee may not
@@ -136,9 +136,9 @@ of liability — survive termination.
 This UAL is subject to OIHS and, for material governed by a Derivative
 Protocol, to that protocol. Order of precedence: (1) this UAL, but only as
 to the rights it expressly grants; (2) each applicable Derivative Protocol,
-but only for the material it covers; (3) OIHS; (4) the LICENSE umbrella
-notice; and, in every case, the English texts prevail over the Chinese
-translations. This UAL and any dispute arising out of it are governed by
+but only for the material it covers; (3) OIHS; and, in every case, the
+English texts prevail over the Chinese translations. This UAL and any dispute
+arising out of it are governed by
 OIHS Section 6.12 (governing law and dispute resolution). No term of this
 UAL may be waived or modified except in a written instrument signed by the
 Owner. No other terms apply to the Licensee unless agreed in writing by
