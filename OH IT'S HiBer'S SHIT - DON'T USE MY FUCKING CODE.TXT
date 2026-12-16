@@ -65,9 +65,9 @@ service, or Derivative Work, and no license to copy it beyond what is
 strictly necessary for such review.
 
 2.2 No Citation. You must not quote, excerpt, cite, reproduce, or otherwise
-refer to the DUMFC Code, or any part of it, in any work, including any
-document, article, presentation, comment, dataset, or software, and whether
-public or internal, except as expressly provided in Section 2.8. You must
+refer to the DUMFC Code, or any part of it, in any work — public or
+internal — including any document, article, presentation, comment,
+dataset, or software, except as expressly provided in Section 2.8. You must
 not identify the DUMFC Code in any work by file name, code line, function
 name, or excerpt, except as provided in Section 2.8. This Section replaces
 OIHS Section 3.3 with respect to the DUMFC Code, and the attribution
@@ -88,22 +88,28 @@ Code, except as provided in Sections 2.8 and 3.3 for Contributions.
 Section 3.2 applies to the DUMFC Code.
 
 2.5 Binary Distribution Files. "Binary Distribution File" has the meaning
-given in OIHS Section 1.20. Notwithstanding OIHS Sections 2.1, 2.4, 3.1, and
-3.4, You may use, run, install, and deploy Binary Distribution Files
-without obtaining a UAL, for Non-Commercial Use only, subject to the
+given in OIHS Section 1.20.
+
+(a) Non-Commercial Use Without UAL. Notwithstanding OIHS Sections 2.1, 2.4,
+3.1, and 3.4, You may use, run, install, and deploy Binary Distribution
+Files without obtaining a UAL, for Non-Commercial Use only, subject to the
 restrictions in this Section. Running, installing, or deploying a Binary
-Distribution File is actual use and constitutes acceptance under OIHS
-Section 2.2. Commercial Use of a Binary Distribution File — including
-integrating it into, or providing functionality to third parties through, a
-product or service that is sold, licensed, or otherwise monetized
-(including software-as-a-service) — is permitted only under a UAL that
-expressly permits it. This Section grants no right to Redistribute a
-Binary Distribution File, to modify it, or to decompile, disassemble, or
-otherwise extract the DUMFC Code from it, except to the extent that
-applicable law expressly permits notwithstanding this Section. For the
-avoidance of doubt, delivering a Binary Distribution File to any third
-party is Redistribution, except as permitted by a UAL, and deploying it on
-Your own servers, cloud instances, or container platforms for
+Distribution File is an act of actual use and constitutes acceptance under
+OIHS Section 2.2(b).
+
+(b) Commercial Use Requires a UAL. Commercial Use of a Binary Distribution
+File — including integrating it into, or providing functionality to third
+parties through, a product or service that is sold, licensed, or otherwise
+monetized (including software-as-a-service) — is permitted only under a
+UAL that expressly permits it.
+
+(c) No Redistribution or Modification. This Section grants no right to
+Redistribute a Binary Distribution File, to modify it, or to decompile,
+disassemble, or otherwise extract the DUMFC Code from it, except to the
+extent that applicable law expressly permits notwithstanding this Section.
+For the avoidance of doubt, delivering a Binary Distribution File to any
+third party is Redistribution, except as permitted by a UAL, and deploying
+it on Your own servers, cloud instances, or container platforms for
 Non-Commercial Use is not Redistribution.
 
 2.6 Patent License for Binary Use. To the extent that the Owner owns or
@@ -118,9 +124,9 @@ or an entity controlling or controlled by You, initiates patent litigation
 against the Owner alleging that the DUMFC Code or a Binary Distribution
 File, as distributed by the Owner, infringes a patent, this patent license
 terminates immediately. This Section does not apply to a counterclaim
-responding to a claim initiated against You, to participation compelled by
-law or by a claim brought against You, or to patent disputes unrelated to
-the DUMFC Code.
+responding to a claim initiated against You, to participation in litigation
+that You did not initiate (including participation compelled by law or by
+legal process), or to patent disputes unrelated to the DUMFC Code.
 
 2.7 No Additional Rights. No license or other right is granted to You beyond
 the review access, the Binary Distribution File use, and the contribution

@@ -1,20 +1,16 @@
 # OH IT'S HiBer'S SHIT (OIHS)
 
-> **English abstract** — OIHS is a private, source-available licensing
-> framework by HiBer2007. It is **not** an open-source license and is not
-> offered to the public: the default state of every OIHS repository is
-> **ALL RIGHTS RESERVED**. Under the OIHS 1.1 terms: (a) merely viewing the
-> Work does **not** constitute acceptance of any license; (b) actual use —
-> copying, modifying, distributing, running a binary — constitutes
-> acceptance; (c) the Work may be viewed and reviewed, and forked through
-> the hosting platform's fork function, but not otherwise used; (d) Code
-> expressly designated under **OIHS-DUMFC** is review-only and must never be
-> quoted, excerpted, copied, modified, or used as source, except for
-> Contributions through the DUMFC contribution exception; (e) officially
-> distributed **binary files** may be used without a UAL for
-> **non-commercial purposes only** — commercial use always requires a
-> written **OIHS-UAL**; and (f) Contributions are governed by a standalone
-> **OIHS-CLA**. The English texts are official and prevail over the Chinese
+> **English abstract** — OIHS 1.1 is a private, source-available licensing
+> framework by HiBer2007 — **not** an open-source license, not offered to
+> the public. Defaults: (1) **all rights reserved**; (2) viewing does
+> **not** constitute acceptance — actual use does; (3) viewing, review,
+> and platform forks are allowed, other use is not; (4) officially
+> distributed **binaries** may be used without a UAL for **non-commercial
+> purposes only** — commercial use always requires a written **OIHS-UAL**;
+> (5) Code expressly designated under **OIHS-DUMFC** is review-only — no
+> citation, copying, modification, or source use, except through the DUMFC
+> contribution exception; (6) Contributions are governed by the standalone
+> **OIHS-CLA**. English texts are official and prevail over the Chinese
 > translations.
 
 ## 这是什么

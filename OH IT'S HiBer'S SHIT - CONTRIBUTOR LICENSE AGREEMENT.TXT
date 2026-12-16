@@ -17,9 +17,9 @@ this agreement. When You submit a Contribution — including by opening a
 pull request, issuing a merge request, sending a patch or commit, or
 otherwise initiating a merge — You accept this agreement and agree to
 comply with its terms, whether or not You sign a separate copy. Submitting
-a Contribution is actual use and also constitutes acceptance under OIHS
-Section 2.2. No Contribution may be submitted or accepted unless the
-Contributor has accepted this agreement.
+a Contribution is an act of actual use and also constitutes acceptance
+under OIHS Section 2.2. No Contribution may be submitted or accepted unless
+the Contributor has accepted this agreement.
 
 2. REPRESENTATIONS
 

@@ -22,15 +22,15 @@ LGPLv3, it is not CC BY-NC-ND 3.0, and it is neither affiliated with nor
 endorsed by the Free Software Foundation or Creative Commons.
 
 Acceptance by actual use. Merely viewing, browsing, caching, indexing, or
-automatically scanning the Work does not, by itself, constitute acceptance of
-this License and does not create a contract between You and the Owner.
-However, when You engage in actual use of the Work — including copying
-beyond what viewing strictly requires, modifying, distributing, deploying,
-running a Binary Distribution File, commercially exploiting, or exercising
-any right that this License or an applicable Derivative Protocol reserves —
-You thereby accept this License, every Derivative Protocol that applies to
-the material You use, and the obligation to comply with their terms. If You
-do not accept these terms, You must not engage in such actual use.
+automatically scanning the Work does not, by itself, constitute acceptance
+of this License and creates no contract between You and the Owner.
+Acceptance arises from actual use. When You copy the Work beyond what
+viewing strictly requires, create a Modification, distribute or deploy the
+Work, run a Binary Distribution File, exploit the Work commercially, or
+exercise any right that this License or an applicable Derivative Protocol
+reserves, You thereby accept this License, every Derivative Protocol that
+applies to the material You use, and the obligation to comply with their
+terms. If You do not accept these terms, You must not engage in actual use.
 
 Private license. The Work is not licensed to the public. Any use of the Work
 is prohibited unless it is (a) the limited review access permitted by
@@ -110,11 +110,11 @@ are completed in the signed instrument.
 the hosting service's fork function (for example, the "Fork" function on
 GitHub), provided that the copy retains the original repository as its
 upstream or prominently links to it and retains the Attribution Notice. A
-Permitted Fork does not, by itself, grant any right to modify the Work
-(except as provided in Section 5.3(c)) or to use it for any purpose beyond
-the review access permitted by Section 2.3, the Binary Distribution File use
-permitted by Section 3.7, and rights granted by a UAL or an applicable
-Derivative Protocol.
+Permitted Fork does not, by itself, grant any right to modify the Work,
+except as provided in Section 5.3(c), nor any right to use the Work beyond
+the review access of Section 2.3, the Binary Distribution File use of
+Section 3.7, and the rights granted by a UAL or an applicable Derivative
+Protocol.
 
 1.14 "Public Use" means any use, reproduction, modification, distribution,
 or other exploitation of the Work by, or making the Work available to, a
@@ -163,20 +163,27 @@ the Work, and only within the scope of a valid UAL. The public availability
 of the Work on a hosting service does not make the Work open source, public
 domain, or licensed for public use.
 
-2.2 Acceptance by Actual Use. Merely viewing, browsing, caching, indexing,
-or automatically scanning the Work does not, by itself, constitute acceptance
-of this License and does not create a contract between You and the Owner.
-When You engage in actual use of the Work — including (a) copying beyond
-what viewing strictly requires; (b) creating a Modification or Derivative
-Work; (c) distributing or making the Work available to third parties beyond
-the Permitted Fork mechanism; (d) running, installing, or deploying a Binary
-Distribution File; (e) commercially exploiting the Work; or (f) exercising
-any right that this License or an applicable Derivative Protocol reserves —
-You thereby accept this License, every Derivative Protocol that applies to
-the material You use, and the obligation to comply with their terms. This
-acceptance is effective whether or not You sign a copy, click a button, or
-otherwise manifest assent. If You do not accept these terms, You must not
-engage in such actual use.
+2.2 Acceptance by Actual Use.
+
+(a) No acceptance by viewing. Merely viewing, browsing, caching, indexing,
+or automatically scanning the Work does not, by itself, constitute
+acceptance of this License and creates no contract between You and the
+Owner.
+
+(b) Acts of actual use. Each of the following is an act of actual use:
+(i) copying the Work beyond what viewing strictly requires; (ii) creating
+a Modification or Derivative Work; (iii) distributing or making the Work
+available to third parties beyond the Permitted Fork mechanism; (iv)
+running, installing, or deploying a Binary Distribution File; (v)
+exploiting the Work commercially; and (vi) exercising any right that this
+License or an applicable Derivative Protocol reserves.
+
+(c) Effect. When You perform an act of actual use, You thereby accept this
+License, every Derivative Protocol that applies to the material You use,
+and the obligation to comply with their terms. This acceptance is effective
+whether or not You sign a copy, click a button, or otherwise manifest
+assent. If You do not accept these terms, You must not engage in actual
+use.
 
 2.3 Limited Review Access. The Owner may make the Work available for
 viewing, review, and reference. You may view, review, and reference the Work
@@ -187,7 +194,9 @@ expressly allows (for example, evaluating Binary Distribution Files under
 OIHS-DUMFC). This Section grants no right to copy the Work except as
 strictly necessary for such viewing, and no right to modify, distribute, or
 use the Work in any product, service, or Derivative Work. Any use beyond
-this review access is actual use and is subject to Sections 2.2 and 2.4.
+this review access is an act of actual use under Section 2.2(b) and,
+except as permitted by Section 3.7 or an applicable Derivative Protocol,
+requires a UAL under Section 2.4.
 
 2.4 UAL Required. Except for the Non-Commercial Use of Binary Distribution
 Files permitted by Section 3.7, and except as expressly permitted by an
@@ -269,8 +278,9 @@ against the Owner alleging that the Work, as distributed by the Owner,
 infringes a patent, the patent license granted under this Section terminates
 immediately for that Licensee. This Section does not apply to: (a) a
 counterclaim responding to a claim initiated against the Licensee; (b)
-participation in litigation compelled by law or by a claim brought against
-the Licensee; or (c) patent disputes unrelated to the Work.
+participation in litigation that the Licensee did not initiate, including
+participation compelled by law or by legal process; or (c) patent disputes
+unrelated to the Work.
 
 3.7 Binary Distribution Files.
 
@@ -278,9 +288,9 @@ the Licensee; or (c) patent disputes unrelated to the Work.
 and 3.4, You may use, run, install, and deploy Binary Distribution Files
 without obtaining a UAL, for Non-Commercial Use only, subject to the
 restrictions in this Section. Running, installing, or deploying a Binary
-Distribution File is actual use and constitutes acceptance under Section
-2.2. You may make backup copies of a Binary Distribution File solely for
-such Non-Commercial Use.
+Distribution File is an act of actual use and constitutes acceptance under
+Section 2.2(b). You may make backup copies of a Binary Distribution File
+solely for such Non-Commercial Use.
 
 (b) Commercial Use Requires a UAL. Commercial Use of a Binary Distribution
 File — including integrating it into, or providing functionality to third
@@ -389,7 +399,7 @@ rights in a Contribution except through the OIHS-CLA.
 (b) Acceptance. By submitting a Contribution — including by opening a pull
 request, issuing a merge request, sending a patch, or otherwise initiating a
 merge — You accept the OIHS-CLA and these terms. Submitting a Contribution
-is actual use and also constitutes acceptance under Section 2.2.
+is an act of actual use and also constitutes acceptance under Section 2.2.
 
 (c) Contribution-Preparation Permission. You may copy and modify the Work
 within a Permitted Fork solely to prepare a Contribution for submission
@@ -450,7 +460,7 @@ prior written permission.
 Protocol, or a UAL in a manner that is curable, the Owner may terminate
 Your rights only by written notice specifying the breach; if You cure the
 breach within thirty (30) days after the notice, Your rights continue. The
-Owner may identify the cure required, and the cure period runs from receipt
+notice may specify the cure required, and the cure period runs from receipt
 of the notice.
 
 (b) Immediate Termination. The following breaches are material and
@@ -548,9 +558,8 @@ of China, excluding its conflict-of-laws rules. Any dispute arising out of
 or relating to them, or to the Work, shall be submitted to the people's
 court with jurisdiction at the domicile of the Owner, unless the parties
 agree in writing in a UAL or other signed instrument on a different forum.
-Nothing in this Section limits any mandatory protection that the law of
-Your habitual residence applies to You notwithstanding this Section, where
-such mandatory law governs the dispute.
+This Section does not limit any mandatory protection that the law of Your
+habitual residence grants You, where that law applies to the dispute.
 
 7. HOW TO APPLY
 
