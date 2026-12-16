@@ -1,0 +1,114 @@
+OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT (OIHS-CLA)
+Version 1.1 — 16 December 2026
+Issued under OIHS Version 1.1
+
+Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>
+All rights reserved.
+
+This agreement governs Contributions to any project governed by the OH
+IT'S HiBer'S SHIT Private License (OIHS) and its Derivative Protocols. The
+contributor grant is set out here, and not in OIHS itself. Capitalized terms
+have the meanings given in OIHS.
+
+1. ACCEPTANCE
+
+Merely viewing or browsing the project does not constitute acceptance of
+this agreement. When You submit a Contribution — including by opening a
+pull request, issuing a merge request, sending a patch or commit, or
+otherwise initiating a merge — You accept this agreement and agree to
+comply with its terms, whether or not You sign a separate copy. Submitting
+a Contribution is actual use and also constitutes acceptance under OIHS
+Section 2.2. No Contribution may be submitted or accepted unless the
+Contributor has accepted this agreement.
+
+2. REPRESENTATIONS
+
+For every Contribution You represent that: (a) the Contribution is Your
+original work, or that You have secured all rights needed to submit it and
+to grant the license in Section 4; (b) You have personally reviewed and
+confirmed the Contribution as required by OIHS Section 5.4, including any
+content generated in whole or in part by artificial intelligence tools,
+and You are the modifier for purposes of that Section; (c) the
+Contribution, to Your knowledge, does not infringe the intellectual
+property rights of any third party and does not contain malicious code; and
+(d) the Contribution does not disclose third-party confidential information
+without authorization.
+
+3. OWNERSHIP
+
+Ownership of the Contribution remains with the Contributor. Nothing in this
+agreement transfers ownership of the Contribution or of the Contributor's
+copyright to the Repository Owner.
+
+4. LICENSE GRANT
+
+Subject to Section 6, the Contributor grants the Repository Owner a
+perpetual, worldwide, non-exclusive, royalty-free, and irrevocable license
+to store, use, reproduce, modify, maintain, build upon, and distribute the
+Contribution as part of the project, in source code and binary forms,
+under OIHS, under any Derivative Protocol the Repository Owner designates,
+and under any UAL. This grant includes the right to distribute the project
+(including the Contribution) to Licensees and to users exercising the
+Binary Distribution File rights of OIHS Section 3.7 or of an applicable
+Derivative Protocol.
+
+5. MANAGEMENT RIGHTS
+
+The license in Section 4 includes the Repository Owner's Management
+Rights: the right to administer and maintain the project, to accept or
+reject contributions, and to determine how the project is organized and
+licensed. "Management Rights" does not include ownership of the
+Contribution.
+
+6. FUTURE DERIVATIVE PROTOCOLS
+
+The Repository Owner may administer the project under Derivative Protocols
+of the OIHS family that it designates. A Derivative Protocol published
+after the date a Contribution was submitted applies to that Contribution
+only if it does not materially increase the Contributor's obligations or
+materially reduce the rights the Contributor retains under this agreement
+and under applicable copyright law. If a new Derivative Protocol would do
+so, it applies to the Contributor's existing Contributions only with the
+Contributor's separate consent.
+
+7. CONTRIBUTOR REUSE
+
+The Contributor may reuse the original expression that the Contributor
+created in a Contribution (excluding pre-existing Work) in other projects
+and under terms of the Contributor's choice, subject to third-party rights.
+The Contributor must not represent that such reuse is endorsed by the Owner
+or the Repository Owner.
+
+8. NO OBLIGATION; SUPPORT
+
+The Repository Owner is not obliged to accept, use, retain, or distribute
+any Contribution, and may remove or refactor it as part of project
+maintenance. Nothing in this agreement creates any technical support,
+maintenance, or update obligation; see OIHS Section 6.11.
+
+9. GOVERNING LAW; LANGUAGE
+
+This agreement and any dispute arising out of it are governed by OIHS
+Section 6.12 (governing law and dispute resolution). This agreement is
+executed in English and Chinese; the English text (OH IT'S HiBer'S SHIT -
+CONTRIBUTOR LICENSE AGREEMENT.TXT) is the official text and prevails over
+the Chinese translation (OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE
+AGREEMENT.CN.TXT) in the event of any conflict or inconsistency. This
+agreement may be amended only in a written instrument signed by the Owner.
+
+10. SIGNATURES (OPTIONAL CONFIRMATION)
+
+Acceptance by submitting a Contribution (Section 1) is sufficient. A
+Repository Owner may, for a specific project, additionally require a signed
+copy of this agreement, in which case the following block applies.
+
+Owner's legal name: [legal name — completed at signing]
+Repository Owner / project: [name]
+Contributor: [legal name]
+Contributor type: [individual / entity]
+
+Owner: ______________________________  Date: ____________________
+
+Contributor: _________________________  Date: ____________________
+
+END OF CLA

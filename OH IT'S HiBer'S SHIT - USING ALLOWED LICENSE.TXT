@@ -1,19 +1,28 @@
 OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE (OIHS-UAL)
-Version 1.0 — 16 December 2026
-Template under OIHS Version 1.0
+Version 1.1 — 16 December 2026
+Template under OIHS Version 1.1
 
 THIS DOCUMENT IS A TEMPLATE ONLY. IT IS NOT A VALID UAL UNTIL THE OWNER HAS
 COMPLETED IT AND SIGNED IT.
 
 This UAL is issued by the Owner to the Licensee under the OH IT'S HiBer'S
-SHIT Private License (OIHS) Version 1.0. OIHS is a private license. No use of
-the Work is permitted except as expressly stated in this UAL. Capitalized
-terms have the meanings given in OIHS.
+SHIT Private License (OIHS) Version 1.1. OIHS is a private license. No use
+of the Work is permitted except as expressly stated in this UAL or as
+permitted by OIHS itself. Capitalized terms have the meanings given in OIHS.
+
+Validity. A UAL is invalid if Section 1, 2, 3, or 4 below is left blank,
+illegible, or internally contradictory. Fields that do not apply must be
+completed as "none" or "N/A", not left blank. Blank or unchecked items are
+not granted. An electronic signature is effective if it is attributable to
+the signing party under applicable law.
 
 1. PARTIES
 
 Owner: HiBer2007
+Owner's legal name for signing: [legal name — completed at signing]
+Owner's notice address: [address / email — completed at signing]
 Licensee: [legal name]
+Licensee's notice address: [address / email]
 Effective date: [date]
 Term: [expiry date / until revoked]
 Territory: [worldwide / specify]
@@ -22,8 +31,8 @@ Territory: [worldwide / specify]
 
 This UAL covers only the Work and portions listed below, identified with
 reasonable specificity (repository, version or commit, and file paths or
-scope). Binary Distribution Files are not Code; if this UAL covers them,
-they must be listed separately.
+scope). Binary Distribution Files (OIHS Section 1.20) are not Code; if this
+UAL covers them, they must be listed separately.
 
 [ ] Code: [repository, commit or version, file paths]
 [ ] Documentation: [repository, version, paths]
@@ -33,19 +42,25 @@ they must be listed separately.
 
 3. PERMITTED USES
 
-Only the uses checked or described below are permitted, and each checked item
-must be described with sufficient specificity to define its scope. An
+Only the uses checked or described below are permitted, and each checked
+item must be described with sufficient specificity to define its scope. An
 unchecked or undescribed item is not granted.
 
 [ ] Internal non-commercial use: [describe]
-[ ] Commercial Use: [describe the permitted commercial use, products, or services]
+[ ] Commercial Use of Code, Documentation, or Data: [describe the permitted
+commercial use, products, or services]
+[ ] Commercial Use of Binary Distribution Files: [describe the permitted
+commercial deployment, products, or services]
 [ ] Modification: [describe permitted modifications and their use]
 [ ] Contribution: [describe permitted contributions]
 [ ] Distribution: [describe permitted distribution, recipients, and channels]
 [ ] Other: [describe]
 
 No other use is permitted. Every use not expressly granted by this UAL is
-reserved by the Owner.
+reserved by the Owner. Unless expressly stated in this UAL, no technical
+support, maintenance, or update obligation is granted; see OIHS Section
+6.11. Long-term or guaranteed support requires a separate written support
+agreement.
 
 4. DERIVATIVE PROTOCOLS
 
@@ -56,8 +71,8 @@ clauses (e) and (f) of OIHS Section 2.5.
 
 | Protocol | Applies to | Permitted? | Scope and conditions |
 | --- | --- | --- | --- |
-| OIHS Version 1.0 | [Code / Documentation / Data] | [Yes / No] | [scope] |
-| OIHS-DUMFC Version 1.0 | [Code] | [Yes / No] | [scope] |
+| OIHS Version 1.1 | [Code / Documentation / Data] | [Yes / No] | [scope] |
+| OIHS-DUMFC Version 1.1 | [Code] | [Yes / No] | [scope] |
 | [Other Derivative Protocol] | [specify] | [Yes / No] | [scope] |
 
 [ ] No Derivative Protocol is permitted. In that case, the Licensee may not
@@ -102,24 +117,32 @@ payment].
 
 8. TERMINATION
 
-This UAL terminates on [date / event], or earlier upon any breach of this
-UAL, of OIHS, or of any applicable Derivative Protocol by the Licensee. On
-termination, the Licensee must cease all use of the Work and must destroy all
-copies in its possession or control, except to the extent that applicable law
-requires their retention. Provisions that by their nature should survive —
-including ownership, attribution, disclaimers of warranty, and limitations of
-liability — survive termination.
+This UAL terminates on [date / event]. A curable breach of this UAL, of
+OIHS, or of any applicable Derivative Protocol gives the Owner the
+termination right described in OIHS Section 6.3(a): written notice
+specifying the breach, with thirty (30) days to cure. A material or
+incurable breach — as described in OIHS Section 6.3(b) — terminates this
+UAL and all rights granted under it immediately. On termination, the
+Licensee must cease all use of the Work and must destroy all copies in its
+possession or control, except to the extent that applicable law requires
+their retention, and except for archival backup copies retained solely for
+audit, legal-compliance, or disaster-recovery purposes, which may not be
+used for any other purpose. Provisions that by their nature should survive —
+including ownership, attribution, disclaimers of warranty, and limitations
+of liability — survive termination.
 
 9. MISCELLANEOUS
 
 This UAL is subject to OIHS and, for material governed by a Derivative
-Protocol, to that protocol. Order of precedence: (1) this UAL, but only as to
-the rights it expressly grants; (2) each applicable Derivative Protocol, but
-only for the material it covers; (3) OIHS; (4) the LICENSE umbrella notice; and,
-in every case, the English texts prevail over the Chinese translations. No
-term of this UAL may be waived or modified except in a written instrument
-signed by the Owner. No other terms apply to the Licensee unless agreed in
-writing by the Owner.
+Protocol, to that protocol. Order of precedence: (1) this UAL, but only as
+to the rights it expressly grants; (2) each applicable Derivative Protocol,
+but only for the material it covers; (3) OIHS; (4) the LICENSE umbrella
+notice; and, in every case, the English texts prevail over the Chinese
+translations. This UAL and any dispute arising out of it are governed by
+OIHS Section 6.12 (governing law and dispute resolution). No term of this
+UAL may be waived or modified except in a written instrument signed by the
+Owner. No other terms apply to the Licensee unless agreed in writing by
+the Owner.
 
 10. SIGNATURES
 
