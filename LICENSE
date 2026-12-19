@@ -11,16 +11,14 @@ owner, except as expressly provided in those documents. A project that
 applies OIHS is licensed under the OIHS text placed in that project's
 LICENSE and LICENSE.CN files, not under this notice.
 
-Under OIHS, the Work is not licensed to the public. Merely
-viewing or browsing the Work does not constitute acceptance of any license.
-Except as expressly provided in the OIHS documents listed below — including
-the limited review access, the Permitted Fork mechanism, the rights of
-Contributors under the OIHS-CLA, and the Non-Commercial Use of officially
-distributed Binary Distribution Files — any actual use of the Work
-constitutes acceptance of the applicable OIHS terms and requires a separate
-written OIHS Using Allowed License (OIHS-UAL) issued by the Owner.
-Commercial Use of any part of the Work, including Binary Distribution
-Files, is permitted only under a UAL that expressly permits it.
+OIHS is a limited open-source license. Under OIHS, the Work is licensed to
+the public on the terms stated in OIHS. Subject to those terms, You may make
+Non-Commercial Use of the Work and exercise the other rights expressly
+granted by OIHS or an applicable Derivative Protocol. Commercial Use,
+Redistribution, and any other use not expressly granted require a separate
+written OIHS Using Allowed License (OIHS-UAL) issued by the Owner. Merely
+viewing or browsing the Work does not constitute acceptance of any license;
+actual use constitutes acceptance under OIHS.
 
 Order of precedence: (1) a signed OIHS-UAL, but only as to the rights it
 expressly grants; (2) each applicable Derivative Protocol, but only for the
@@ -31,21 +29,21 @@ translations.
 License documents:
 
 - OH IT'S HiBer'S SHIT.TXT
-  OIHS Version 1.2 — English official text
+  OIHS Version 1.3 — English official text
 - OH IT'S HiBer'S SHIT.CN.TXT
-  OIHS Version 1.2 — Chinese translation
+  OIHS Version 1.3 — Chinese translation
 - OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.TXT
-  OIHS-DUMFC Version 1.2 — English official text
+  OIHS-DUMFC Version 1.3 — English official text
 - OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.CN.TXT
-  OIHS-DUMFC Version 1.2 — Chinese translation
+  OIHS-DUMFC Version 1.3 — Chinese translation
 - OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.TXT
-  OIHS-UAL Version 1.2 — English template
+  OIHS-UAL Version 1.3 — English template
 - OH IT'S HiBer'S SHIT - USING ALLOWED LICENSE.CN.TXT
-  OIHS-UAL Version 1.2 — Chinese translation
+  OIHS-UAL Version 1.3 — Chinese translation
 - OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.TXT
-  OIHS-CLA Version 1.2 — English official text
+  OIHS-CLA Version 1.3 — English official text
 - OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.CN.TXT
-  OIHS-CLA Version 1.2 — Chinese translation
+  OIHS-CLA Version 1.3 — Chinese translation
 
 Capitalized terms used in this notice have the meanings given in OIHS.
 Nothing in this repository constitutes legal advice, and nothing here grants

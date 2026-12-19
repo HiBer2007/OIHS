@@ -1,11 +1,11 @@
 OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT（OIHS-CLA）
-版本 1.2 — 2026年12月16日
-依据 OIHS 版本 1.2 签发
+版本 1.3 — 2026年12月19日
+依据 OIHS 版本 1.3 签发
 
 版权所有 (C) 2026 HiBer2007 <https://github.com/HiBer2007>
 保留所有权利。
 
-本协议管辖对任何受 OH IT'S HiBer'S SHIT 私有许可证（OIHS）及其衍生协议
+本协议管辖对任何受 OH IT'S HiBer'S SHIT 有限开源许可证（OIHS）及其衍生协议
 管辖的项目的贡献。贡献者授权在本协议中规定，而不在 OIHS 主协议中规定。
 大写术语具有 OIHS 赋予的含义。
 

@@ -1,12 +1,12 @@
 OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT (OIHS-CLA)
-Version 1.2 — 16 December 2026
-Issued under OIHS Version 1.2
+Version 1.3 — 19 December 2026
+Issued under OIHS Version 1.3
 
 Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>
 All rights reserved.
 
 This agreement governs Contributions to any project governed by the OH
-IT'S HiBer'S SHIT Private License (OIHS) and its Derivative Protocols. The
+IT'S HiBer'S SHIT Limited Open-Source License (OIHS) and its Derivative Protocols. The
 contributor grant is set out here, and not in OIHS itself. Capitalized terms
 have the meanings given in OIHS.
 
